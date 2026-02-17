@@ -4,6 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
     <style>
     .vhJ6Pe {
     display: -webkit-box;
@@ -14,12 +15,28 @@
     }
     </style>
   </head>
-  <body class="p-5">
-    <h1 class="text-3xl font-bold underline">
-      Hello world!
-    </h1>
+  <body class="">
+    <header class="flex justify-between p-8 bg-blue-50">
+      <div><h2 class="text-xl font-bold">SwiftCart</h2></div>
+      <div class="hidden md:block">
+        <nav class="flex gap-5">
+          <li class="list-none">Home</li>
+          <li class="list-none">Product</li>
+          <li class="list-none">About</li>
+          <li class="list-none">Contact</li>
+        </nav>
+      </div>
+      <div>
+        <i class="fa-solid fa-cart-arrow-down"></i>
+      </div>
+    </header>
+    <section>
+      <div class="bg-[url('https://raw.githubusercontent.com/Apollo-Level2-Web-Dev/mission-restart-a6/refs/heads/main/Assets/banner-image.png')] h-[100vh] bg-no-repeat bg-cover">
+        <!-- <img src="./banner-image.png" alt="" srcset="" class="w-full h-[100vh] cover"> -->
+      </div>
+    </section>
 
-    <div id="item" class="grid grid-template-columns grid-cols-3 gap-5 justify-items-center"></div>
+    <!-- <div id="item" class="grid grid-template-columns grid-cols-3 gap-5 justify-items-center"></div> -->
 
  
 
